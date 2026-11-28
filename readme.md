@@ -1,4 +1,5 @@
 # bMail ID Infrastructure — source build of the research prototype
+# I wnat to try to see if I can directly make change in the repositry
 
 Built from the original research prototype, included (anonymised for review: author names, citations and local paths replaced; otherwise unchanged) as
 `prototype/bmail_id_research_prototype.html` (2,052 lines; SHA-256 in
